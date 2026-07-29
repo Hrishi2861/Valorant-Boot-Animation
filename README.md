@@ -8,4 +8,4 @@ Valorant Boot-Animation For Rooted Android. (Hyper-OS not Supported For Now)
 
 ---
 
-Tested on AOSP/MiUI on POCO F3/Mi 11X/Redmi K40 (Alioth/Aliothin)
+Tested on AOSP/MiUI on POCO F3/Mi 11X/Redmi K40 and POCO F6 (Alioth/Aliothin)
